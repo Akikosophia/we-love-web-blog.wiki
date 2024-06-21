@@ -12,7 +12,6 @@ Justus - digital gardening
 
 Jad Jourban
 ![20240621_193009](https://github.com/Akikosophia/we-love-web-blog/assets/144008863/8e5fa16d-fb00-4b36-9c32-f76ceafde044)
-![M1VgP](https://github.com/Akikosophia/we-love-web-blog/assets/144008863/8b136939-2001-4176-952c-d4eb578ac2a2)
 ![20240621_193043](https://github.com/Akikosophia/we-love-web-blog/assets/144008863/c289f472-3bfb-4a7a-89cc-6aabc55ce74f)
 ![20240621_193049](https://github.com/Akikosophia/we-love-web-blog/assets/144008863/5dda3ccf-cacf-4c78-8f19-2265f5dae5d7)
 ![20240621_193059](https://github.com/Akikosophia/we-love-web-blog/assets/144008863/ca68a920-7108-49a4-a346-880508cb1036)
