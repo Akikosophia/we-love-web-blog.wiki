@@ -1,3 +1,33 @@
+### Vasillis van Gemert
+
+Love nonsense!
+
+Voorbeelden:
+Het poppetje is eigenlijk een font die een graficus heeft gemaakt. Als je op de letter L klikt komen er laser stralen uit.
+
+Book flip 
+Chaos, tekst word omgedraaid :p
+
+Clocks made by Vasllis 
+
+Blokken 3d !!
+
+Toegankelijkheid 
+
+Hij heeft een redesign gemaakt voor iemand die later blind werd (screenreader)
+
+Heeft alle headings weggehaald omdat hij daar gek van werd
+
+Hij heeft het kort gehouden 
+
+—
+
+The ferries of Amsterdam
+
+Hij had eerst een alternatieve tekst bedacht en daarna pas wanneer hij dat grappig vond een animaties erbij gemaakt
+
+
+
 ### Justus - digital gardening
 
 ![20240621_193423](https://github.com/Akikosophia/we-love-web-blog/assets/144008863/cd392d2e-a869-47cf-a50d-29ba83ffe099)
